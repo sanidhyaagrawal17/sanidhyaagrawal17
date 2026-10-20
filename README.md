@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/sanidhyaagrawal17)
 
 <p align="center">
-  <b>B.Tech CSE '27 @ Medi-Caps University</b> · Focusing on Asynchronous APIs, Network Protocols, and Applied Machine Learning.
+  <b>B.Tech CSE '27 @ Medi-Caps University</b> · Focusing on REST APIs, Network Protocols, and Applied Machine Learning.
 </p>
 
 ---
@@ -18,7 +18,7 @@
 
 ## 📌 Technical Focus
 
-- **Backend Architecture & APIs**: Designing asynchronous microservices, rate-limiting systems, and data pipelines using **Python (FastAPI)** and **Node.js (Express)**.
+- **Backend Architecture & APIs**: Designing reliable backend services, rate-limiting systems, and data pipelines using **Python (FastAPI)** and **Node.js (Express)**.
 - **Computer Networking & Protocols**: Socket programming, ICMP latency/telemetry monitoring, CIDR subnetting calculations, and Cisco Meraki API integrations.
 - **Applied Machine Learning & Safety**: Production ML pipelines using **XGBoost** and **SMOTE** on tabular datasets, model interpretability with **SHAP**, and strict **Human-in-the-Loop (HITL)** safeguards.
 

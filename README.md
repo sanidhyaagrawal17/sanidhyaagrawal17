@@ -23,7 +23,7 @@
 | **Languages** | `Python`, `SQL`, `JavaScript`, `TypeScript` |
 | **Cloud & Serverless** | `AWS Lambda`, `API Gateway (HTTP API v2)`, `DynamoDB`, `SSM Parameter Store`, `CloudWatch Logs`, `Docker` |
 | **Backend & Data** | `FastAPI`, `PostgreSQL 16`, `SQLAlchemy 2.0`, `Alembic`, `SQLite`, `ChromaDB`, `NetworkX`, `Pydantic v2` |
-| **Frontend** | `React`, `Next.js 14` |
+| **Frontend** | `React 18`, `Vite`, `Next.js 14` |
 | **AI & Integration** | `REST APIs`, `MCP (JSON-RPC 2.0)`, `RAG`, `Ollama`, `Tesseract OCR`, `Playwright` |
 | **Testing & Networking** | `pytest`, `GitHub Actions`, `Git`, `TCP/IP`, `Cisco CCNAv7 Curriculum` |
 
@@ -51,7 +51,7 @@
 
 ## Additional Notable Projects
 
-- **[NetSage AI](https://github.com/sanidhyaagrawal17/netsage-ai)** — Offline neuro-symbolic Cisco Packet Tracer diagnostic tool using Tesseract OCR, NetworkX topology graphs, deterministic L1–L7 checks, and local Ollama SLM explanations.
+- **[NetSage AI](https://github.com/sanidhyaagrawal17/netsage-ai)** — Multimodal neuro-symbolic AIOps & React 18/Vite Network Digital Twin Studio featuring Multi-Building Fault-Cone v2 + CEGIS verification (**100% on 20 campus cases**, **87.7% token reduction**), zero-VRAM SQLite FTS5 multi-vendor offline RAG, deterministic L1-L7 verification (**0.54 ms**), a personally trained domain-distilled 4B edge SLM (`NetSage-Gemma4-E4B v2`, **86.0% BF16** / **73.0% Q4_K_M** in 6 GB VRAM), and **110/110 `pytest` tests**.
 - **[TrustDesk](https://github.com/sanidhyaagrawal17/trustdesk)** — Lightweight helpdesk and workflow tracking prototype.
 - **[Playwright QA Suite](https://github.com/sanidhyaagrawal17/playwright-qa-suite)** — Automated browser E2E and REST API contract verification suite using Playwright and `pytest`.
 

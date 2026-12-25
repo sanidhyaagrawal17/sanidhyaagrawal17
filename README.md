@@ -52,7 +52,8 @@
 ## Additional Notable Projects
 
 - **[NetSage AI](https://github.com/sanidhyaagrawal17/netsage-ai)** — Multimodal neuro-symbolic AIOps & React 18/Vite Network Digital Twin Studio featuring Multi-Building Fault-Cone v2 + CEGIS verification (**100% on 20 campus cases**, **87.7% token reduction**), zero-VRAM SQLite FTS5 multi-vendor offline RAG, deterministic L1-L7 verification (**0.54 ms**), a personally trained domain-distilled 4B edge SLM (`NetSage-Gemma4-E4B v2`, **86.0% BF16** / **73.0% Q4_K_M** in 6 GB VRAM), and **110/110 `pytest` tests**.
-- **[TrustDesk](https://github.com/sanidhyaagrawal17/trustdesk)** — Lightweight helpdesk and workflow tracking prototype.
+- **[TrustDesk](https://github.com/sanidhyaagrawal17/trustdesk)** — Synthetic loan assistant with streaming SSE, auditability, PII masking, hybrid intent routing, and honest evaluation.
+- **[NetPass Gateway](https://github.com/sanidhyaagrawal17/netpass-gateway)** — Full-stack Network Access Control (NAC) & External Captive Portal (`React`/`Vite`, `FastAPI`, `SQLite`) interfacing with Cisco Meraki infrastructure.
 - **[Playwright QA Suite](https://github.com/sanidhyaagrawal17/playwright-qa-suite)** — Automated browser E2E and REST API contract verification suite using Playwright and `pytest`.
 
 ---

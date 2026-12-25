@@ -47,6 +47,10 @@
 - Built a stdio Model Context Protocol (`MCP`) server exposing 4 structured analytical tools over a 257-title `SQLite` database with dual-layer read-only protection (`?mode=ro` URI lock + lexical SQL validator).
 - Verified with automated `pytest` tests and a 20-case evaluation suite achieving **sub-2ms** average end-to-end latency.
 
+### 5. [PatchSight](https://github.com/sanidhyaagrawal17/patchsight) — Autonomous Visual & Full-Stack Bug-Repair Agent
+- Built a multimodal repair engine with parallel ReAct branching (`B=2` isolated git worktrees), Tavily live docs grounding, 3-tier sandboxed execution, and Playwright (`1280x720`) visual verification powered by `NVIDIA Nemotron-3.5-Super-VL` on Nebius Token Factory.
+- Achieved **87/100** on the live Core-100 benchmark (`v0.2`: `40/40` Python, `28/30` JS, `19/30` visual UI) with **75 `pytest` tests**, a FastAPI + SSE trajectory UI, and MIT license.
+
 ---
 
 ## Additional Notable Projects

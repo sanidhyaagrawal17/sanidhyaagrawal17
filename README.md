@@ -31,10 +31,10 @@
 ## Featured Projects
 
 ### 1. [VeriSpec](https://github.com/sanidhyaagrawal17/verispec) - Deterministic PR Specification Verifier & Closed-Loop CEGIS Auto-Repair
-*Live Showcase: [sanidhyaagrawal17.github.io/verispec](https://sanidhyaagrawal17.github.io/verispec/) | Release: [`v1.0.0`](https://github.com/sanidhyaagrawal17/verispec/releases/tag/v1.0.0) (`f292e80`, Apache-2.0)*
+*Live Showcase: [sanidhyaagrawal17.github.io/verispec](https://sanidhyaagrawal17.github.io/verispec/) | Release: [`v1.1.0`](https://github.com/sanidhyaagrawal17/verispec/releases/tag/v1.1.0) (`7e7e336`, Apache-2.0)*
 - Engineered a zero-LLM 8-rule `StrictClaimVerifier` over Python AST, OpenAPI 3.0/3.1, SQL DDL, and `pytest` logs (**1.00 P/R/F1**, **0.21 ms** mean latency across 2,874 claims), featuring 2-pass repo-wide FastAPI/Flask AST route extraction (`39` routes, `113` symbols) and AST-based inline Python SQLite DDL extraction (`10` tables + `10` indexes, `10/10` real-repo match).
-- Built a `NetworkX` 2-hop context-cone slicer (**72.52%** token reduction in **0.247 ms**), closed-loop CEGIS auto-repair with a deterministic-gated `remove_ungroundable` action (`adv_01`-`adv_04` retractable; `adv_05`-`adv_07` repair-only), an OWASP LLM01 indirect prompt-injection shield (NFKC, BiDi stripping, 64-bit nonce envelopes, deterministic verdict guards), and AES-256-GCM / `scrypt` IAM.
-- Verified with **159 passing `pytest` tests (0 warnings)**, `tsc --noEmit` 0 errors, and green CI + GitHub Pages deployment.
+- Built a `NetworkX` 2-hop context-cone slicer (**72.52%** token reduction in **0.247 ms**), closed-loop CEGIS auto-repair with a deterministic-gated `remove_ungroundable` action, an OWASP LLM01 indirect prompt-injection shield (NFKC, BiDi stripping, 64-bit nonce envelopes, deterministic verdict guards), and AES-256-GCM / `scrypt` IAM.
+- **`VeriSpec-RealWorld-120` v2.1 sequential distillation** (`Qwen3.8-27B -> Gemma-4-26B-A4B -> Gemma-4-E4B-it`): 4B student hits **97.5% CEGIS-3 / 70-75% 1-Shot** BF16 (beating 26B/27B teachers at `95.8%`) and **91.7% CEGIS-3** on local RTX 4050 `Q4_K_M` (`3,489 MiB` peak VRAM, `100%` GPU), **100% LLM01**, **4/4** anti-forgetting; verified with **159 passing `pytest` tests (0 warnings)** and green CI + GitHub Pages.
 
 ### 2. [StrataCut](https://github.com/sanidhyaagrawal17/stratacut) - Offline IaC & Kubernetes Attack-Graph Security Verifier
 - Built an offline multi-cloud (`AWS`/`GCP` Terraform HCL) and Kubernetes (`k3s` / `NetworkPolicy` / RBAC) policy verifier that builds unified `NetworkX` attack graphs and synthesizes least-privilege patches, reducing attack paths from **124 to 4 (96.8%)** with **0/8 false positives** and **75.5 ms** median latency across **48 scenarios**.
